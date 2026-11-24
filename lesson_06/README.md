@@ -3,5 +3,5 @@
 
 # Где смотреть
 
-| конспект | [тут](lectures\lesson_06.md) |
-| презентация | [тут](materials\память.pptx) |
+| конспект | lectures\lesson_06.md |
+| презентация | materials\память.pptx |
